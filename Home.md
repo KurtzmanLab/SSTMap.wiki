@@ -10,6 +10,8 @@ To Do list:
 
 4)* Diff Script for testing output.
 
+5) Bulk Density should have a default value for each water model but also allow an input.
+
 5) Stop continuous integration (CI).  
 
 6) Link the divide the GIST box scripts
