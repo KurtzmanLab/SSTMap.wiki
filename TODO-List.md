@@ -12,6 +12,8 @@ To Do list:
 
 4) Start continuous integration (CI).  1. 
 
+5)  LJ on all parts of water...
+
 5) Link the divide the GIST box scripts
 
 6) Anthony's box vmd code for SSTMap output
