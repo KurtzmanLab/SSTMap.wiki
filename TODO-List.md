@@ -3,6 +3,7 @@ Welcome to the SSTMap wiki!
 To Do list:  
 
 1. * Windows Compatibility *
+   * edit tutorial to require Python 2.7 and give instructions to set environment to 2.7 if using later version
 
 2) * Speed up to cpptraj speeds -- the code for GIST is slow *
    a)  calculate hydrogen bonds - off to begin with....   This is the rate limiting step
