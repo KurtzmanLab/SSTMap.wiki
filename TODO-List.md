@@ -5,15 +5,11 @@ To Do list:
 1. * Windows Compatibility *
    * edit tutorial to require Python 2.7 and give instructions to set environment to 2.7 if using later version
 
-2) * Speed up to cpptraj speeds -- the code for GIST is slow *
-   a)  calculate hydrogen bonds - off to begin with....   This is the rate limiting step
-   b)  speed up calculation of h-bonding.   
+2) flag for density (default to tip3p at 300K .0334.  Give a warning that this is the case)
 
-3) flag for density (default to tip3p at 300K .0334.  Give a warning that this is the case)
+3) 
 
 4) Start continuous integration (CI).  1. 
-
-5)  LJ on all parts of water...
 
 5) Link the divide the GIST box scripts
 
