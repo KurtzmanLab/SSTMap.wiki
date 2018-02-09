@@ -6,7 +6,7 @@ Some notes from meeting with Tobias, the following improvements in the code are 
    - Updated docstrings and more comments
    - Make import statements comply with pep8 rules
 
-* Use a quantity-based data structure for gist. Instead of using a big matrix of voxels and quantities, break up the matrix into separate data objects (of same time) for individual quantities.
+* Use a quantity-based data structure for gist. Instead of using a big matrix of voxels and quantities, break up the matrix into separate data objects (of same type) for individual quantities.
 
 * Improve plotting functions in `utils`, return plotting objects upon request.
 
